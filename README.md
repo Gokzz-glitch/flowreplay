@@ -14,6 +14,12 @@ A plausible final answer can mask a wrong tool call, skipped approval, or duplic
 
 **First user:** Engineer maintaining one AI workflow; first interviews with n8n builders who change production prompts or routing.
 
+## Where to start
+
+- **Team:** [Roadmap and milestone gates](docs/ROADMAP.md)
+- **Coding agents:** [Repository instructions](AGENTS.md)
+- **Current status:** planning only. The roadmap identifies the first build step and what must be confirmed before coding.
+
 ## Start here
 
 1. [Market research](docs/MARKET-RESEARCH.md)
